@@ -1,0 +1,7 @@
+*.zip
+*.rar
+*.txt
+*.bd
+*.bkp
+.env
+*.env
