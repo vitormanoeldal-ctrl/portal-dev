@@ -9,7 +9,6 @@
 <body>
   <header>
     <h1>Fale Comigo</h1>
-    <p>Entre em contato através dos canais abaixo</p>
     <nav>
       <a href="index.html">Início</a>
       <a href="contato.html">Contato</a>
@@ -18,8 +17,22 @@
 
   <main>
     <section class="card">
-      <h2>Contato</h2>
-      <p>E-mail: aluno@senai.br</p>
+      <h2>Envie uma Mensagem</h2>
+      <form>
+        <div class="form-group">
+          <label for="nome">Nome Completo:</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem..."></textarea>
+        </div>
+        <button type="submit">Enviar Mensagem</button>
+      </form>
     </section>
   </main>
 
